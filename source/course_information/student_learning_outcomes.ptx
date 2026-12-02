@@ -2,6 +2,16 @@
 <subsection xml:id="student_learning_outcomes" label="student_learning_outcomes" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Student Learning Outcomes</title>
   <p>
-    Student Learning Outcomes go here
+    Upon successful completion of this course, students will be able to
+    <ul>
+      <li>compute partial derivatives, directional derivatives, and gradients of functions of several variables, and apply the chain rule,</li>
+      <li>find tangent planes and linear approximations to surfaces,</li>
+      <li>find and classify the extreme values of a function of several variables, including constrained extrema by the method of Lagrange multipliers,</li>
+      <li>use a change of variables to evaluate a multiple integral,</li>
+      <li>evaluate line integrals and surface integrals of functions and vector fields, and compute the curl and divergence of a vector field,</li>
+      <li>apply the Fundamental Theorem for Line Integrals, Green<rsq/>s Theorem, Stokes<rsq/> Theorem, and the Divergence Theorem,</li>
+      <li>determine whether a sequence or an infinite series converges, using the comparison, alternating series, ratio, and root tests,</li>
+      <li>find the radius and interval of convergence of a power series, and represent functions by power series, including Taylor and Maclaurin series.</li>
+    </ul>
   </p>
 </subsection>
