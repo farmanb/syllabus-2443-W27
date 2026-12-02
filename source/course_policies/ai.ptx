@@ -8,10 +8,10 @@
     </p>
   </introduction>
 
-  <subsubsection xml:id="ai_quizzes_exams" label="ai_quizzes_exams">
-    <title>Quizzes and Exams</title>
+  <subsubsection xml:id="ai_exams" label="ai_exams">
+    <title>Exams</title>
     <p>
-      The use of <init>AI</init> tools, or of any electronic device that can access them, is <alert>prohibited</alert> during all quizzes and exams.
+      The use of <init>AI</init> tools, or of any electronic device that can access them, is <alert>prohibited</alert> during all exams.
       Any such use will be treated as a case of academic dishonesty under the <xref ref="academic_honor_code" text="title"/>.
     </p>
   </subsubsection>
