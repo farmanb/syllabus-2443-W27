@@ -2,7 +2,7 @@
 <subsection xml:id="course_topics" label="course_topics" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Course Topics</title>
   <p>
-    The course covers the following sections of the textbook (<xref ref="required_textbook" text="title"/>), in the order listed.
+    The course covers the following sections of the <xref ref="required_textbook" text="custom">textbook</xref>, in the order listed.
   </p>
   <dl>
     <li>
