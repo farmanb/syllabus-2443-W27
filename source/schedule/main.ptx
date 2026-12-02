@@ -38,20 +38,20 @@
       </row>
       <row bottom="minor">
         <cell>Tue, Dec 15</cell>
-        <cell>
-          <line>15.9 Change of Variables in Multiple Integrals</line>
-          <line>16.1 Vector Fields</line>
-        </cell>
+        <cell><p>15.9 Change of Variables in Multiple Integrals</p></cell>
         <cell></cell>
       </row>
       <row bottom="major">
         <cell>Thu, Dec 17</cell>
-        <cell><p><alert>Exam 1 (14.3<ndash/>14.8, 15.9, 16.1)</alert></p></cell>
+        <cell><p><alert>Exam 1 (14.3<ndash/>14.8, 15.9)</alert></p></cell>
         <cell></cell>
       </row>
       <row bottom="minor">
         <cell>Tue, Jan 5</cell>
-        <cell><p>16.2 Line Integrals</p></cell>
+        <cell>
+          <line>16.1 Vector Fields</line>
+          <line>16.2 Line Integrals</line>
+        </cell>
         <cell></cell>
       </row>
       <row bottom="major">
@@ -85,20 +85,20 @@
       </row>
       <row bottom="major">
         <cell>Thu, Jan 21</cell>
-        <cell><p>16.7 Surface Integrals (continued)</p></cell>
+        <cell>
+          <line>16.7 Surface Integrals (continued)</line>
+          <line>16.8 Stokes<rsq/> Theorem</line>
+        </cell>
         <cell></cell>
       </row>
       <row bottom="minor">
         <cell>Tue, Jan 26</cell>
-        <cell><p><alert>Exam 2 (16.2<ndash/>16.7)</alert></p></cell>
+        <cell><p>16.9 The Divergence Theorem</p></cell>
         <cell></cell>
       </row>
       <row bottom="major">
         <cell>Thu, Jan 28</cell>
-        <cell>
-          <line>16.8 Stokes<rsq/> Theorem</line>
-          <line>16.9 The Divergence Theorem</line>
-        </cell>
+        <cell><p><alert>Exam 2 (16.1<ndash/>16.9)</alert></p></cell>
         <cell></cell>
       </row>
       <row bottom="minor">
@@ -119,33 +119,33 @@
       </row>
       <row bottom="major">
         <cell>Thu, Feb 11</cell>
-        <cell><p>11.6 The Ratio and Root Tests</p></cell>
+        <cell>
+          <line>11.6 The Ratio and Root Tests</line>
+          <line>11.8 Power Series</line>
+        </cell>
         <cell></cell>
       </row>
       <row bottom="minor">
         <cell>Tue, Feb 16</cell>
-        <cell><p><alert>Exam 3 (16.8<ndash/>16.9, 11.1<ndash/>11.6)</alert></p></cell>
+        <cell>
+          <line>11.9 Representations of Functions as Power Series</line>
+          <line>11.10 Taylor and Maclaurin Series</line>
+        </cell>
         <cell></cell>
       </row>
       <row bottom="major">
         <cell>Thu, Feb 18</cell>
-        <cell>
-          <line>11.8 Power Series</line>
-          <line>11.9 Representations of Functions as Power Series</line>
-        </cell>
+        <cell><p><alert>Exam 3 (Chapter 11)</alert></p></cell>
         <cell></cell>
       </row>
       <row bottom="minor">
         <cell>Tue, Feb 23</cell>
-        <cell><p>11.10 Taylor and Maclaurin Series</p></cell>
+        <cell><p>Review for the final exam</p></cell>
         <cell></cell>
       </row>
       <row bottom="major">
         <cell>Thu, Feb 25</cell>
-        <cell>
-          <line>Review for the final exam</line>
-          <line><alert>Common Final Exam in the evening (tentative)</alert></line>
-        </cell>
+        <cell><p><alert>Common Final Exam (tentative)</alert></p></cell>
         <cell></cell>
       </row>
     </tabular>
