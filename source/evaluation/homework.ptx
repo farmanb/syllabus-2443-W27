@@ -2,10 +2,8 @@
 <subsection xml:id="homework" label="homework" component="homework">
   <title>Homework</title>
   <p>
-    Homework assignments are a critical component of the course.
-    They are designed to reinforce the concepts covered in lectures and provide hands-on experience.
-    Assignments will include a mix of logical proofs, programming tasks, and conceptual exercises.
-    Solutions must be submitted on time and will be graded for clarity and correctness.
+    Homework is completed online using WeBWorK, and your homework grade is based on the work you submit there.
+    Mathematics is learned by doing, so the homework is where most of your learning in this course will take place; working the problems yourself is the best preparation for the exams.
     Collaboration is encouraged, but each student must submit their own work.
   </p>
 
