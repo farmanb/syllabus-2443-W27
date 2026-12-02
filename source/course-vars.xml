@@ -2,7 +2,7 @@
 <!-- Per-course values. Each <custom ref="name"/> in the source is replaced by the matching <custom name="name"> below. -->
 <customizations>
   <custom name="courseno">2443</custom>
-  <custom name="sectionno">SECTION#</custom>
+  <custom name="sectionno">005</custom>
   <custom name="term">Winter</custom>
   <custom name="year">2027</custom>
   <custom name="withdraw">Friday, February 5</custom>
