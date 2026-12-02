@@ -4,113 +4,127 @@
   <table xml:id="schedule-table">
     <title>Weekly Schedule (the instructor reserves the right to modify the schedule as needed)</title>
     <tabular width="100%" halign="left" valign="top" top="minor">
-      <col width="17%"/>
-      <col width="38%"/>
-      <col width="45%"/>
+      <col width="20%"/>
+      <col width="80%"/>
       <row header="yes" bottom="medium">
         <cell>Date</cell>
         <cell>Topic</cell>
-        <cell>Homework</cell>
       </row>
       <row bottom="major">
-        <cell>Wed, Mar 11</cell>
-        <cell><p>Material</p></cell>
-        <cell><p>Homework</p></cell>
+        <cell>Thu, Dec 3</cell>
+        <cell>
+          <line>14.3 Partial Derivatives</line>
+          <line>14.4 Tangent Planes and Linear Approximations</line>
+        </cell>
       </row>
       <row bottom="minor">
-        <cell>Mon, Mar 16</cell>
-        <cell><p>Material</p></cell>
-        <cell><p>Homework</p></cell>
+        <cell>Tue, Dec 8</cell>
+        <cell>
+          <line>14.5 The Chain Rule</line>
+          <line>14.6 Directional Derivatives and the Gradient Vector</line>
+        </cell>
       </row>
       <row bottom="major">
-        <cell>Wed, Mar 18</cell>
-        <cell><p>Material</p></cell>
-        <cell><p>Homework</p></cell>
+        <cell>Thu, Dec 10</cell>
+        <cell>
+          <line>14.7 Maximum and Minimum Values</line>
+          <line>14.8 Lagrange Multipliers</line>
+        </cell>
       </row>
       <row bottom="minor">
-        <cell>Mon, Mar 23</cell>
-        <cell><p>Material</p></cell>
-        <cell><p>Homework</p></cell>
+        <cell>Tue, Dec 15</cell>
+        <cell><p>15.9 Change of Variables in Multiple Integrals</p></cell>
       </row>
       <row bottom="major">
-        <cell>Wed, Mar 25</cell>
-        <cell><p>Material</p></cell>
-        <cell><p>Homework</p></cell>
+        <cell>Thu, Dec 17</cell>
+        <cell><p><alert>Exam 1 (14.3<ndash/>14.8, 15.9)</alert></p></cell>
       </row>
       <row bottom="minor">
-        <cell>Mon, Mar 30</cell>
-        <cell><p>Material</p></cell>
-        <cell><p>Homework</p></cell>
+        <cell>Tue, Jan 5</cell>
+        <cell>
+          <line>16.1 Vector Fields</line>
+          <line>16.2 Line Integrals</line>
+        </cell>
       </row>
       <row bottom="major">
-        <cell>Wed, Apr 1</cell>
-        <cell><p>Material</p></cell>
-        <cell><p>Homework</p></cell>
-      </row>
-      <row bottom="major">
-        <cell>Wed, Apr 8</cell>
-        <cell><p>Material</p></cell>
-        <cell><p>Homework</p></cell>
+        <cell>Thu, Jan 7</cell>
+        <cell>
+          <line>16.2 Line Integrals (continued)</line>
+          <line>16.3 The Fundamental Theorem for Line Integrals</line>
+        </cell>
       </row>
       <row bottom="minor">
-        <cell>Mon, Apr 13</cell>
-        <cell><p>Material</p></cell>
-        <cell><p>Homework</p></cell>
+        <cell>Tue, Jan 12</cell>
+        <cell>
+          <line>16.4 Green<rsq/>s Theorem</line>
+          <line>16.5 Curl and Divergence</line>
+        </cell>
       </row>
       <row bottom="major">
-        <cell>Wed, Apr 15</cell>
-        <cell><p>Material</p></cell>
-        <cell><p>Homework</p></cell>
+        <cell>Thu, Jan 14</cell>
+        <cell><p>16.6 Parametric Surfaces and Their Areas</p></cell>
       </row>
       <row bottom="minor">
-        <cell>Mon, Apr 20</cell>
-        <cell><p>Material</p></cell>
-        <cell><p>Homework</p></cell>
+        <cell>Tue, Jan 19</cell>
+        <cell>
+          <line>16.6 Parametric Surfaces and Their Areas (continued)</line>
+          <line>16.7 Surface Integrals</line>
+        </cell>
       </row>
       <row bottom="major">
-        <cell>Wed, Apr 22</cell>
-        <cell><p>Material</p></cell>
-        <cell><p>Homework</p></cell>
+        <cell>Thu, Jan 21</cell>
+        <cell>
+          <line>16.7 Surface Integrals (continued)</line>
+          <line>16.8 Stokes<rsq/> Theorem</line>
+        </cell>
       </row>
       <row bottom="minor">
-        <cell>Mon, Apr 27</cell>
-        <cell><p>Material</p></cell>
-        <cell><p>Homework</p></cell>
+        <cell>Tue, Jan 26</cell>
+        <cell><p>16.9 The Divergence Theorem</p></cell>
       </row>
       <row bottom="major">
-        <cell>Wed, Apr 29</cell>
-        <cell><p>Material</p></cell>
-        <cell><p>Homework</p></cell>
+        <cell>Thu, Jan 28</cell>
+        <cell><p><alert>Exam 2 (16.1<ndash/>16.9)</alert></p></cell>
       </row>
       <row bottom="minor">
-        <cell>Mon, May 4</cell>
-        <cell><p>Material</p></cell>
-        <cell><p>Homework</p></cell>
+        <cell>Tue, Feb 2</cell>
+        <cell>
+          <line>11.1 Sequences</line>
+          <line>11.2 Series</line>
+        </cell>
       </row>
       <row bottom="major">
-        <cell>Wed, May 6</cell>
-        <cell><p>Material</p></cell>
-        <cell><p>Homework</p></cell>
+        <cell>Thu, Feb 4</cell>
+        <cell>
+          <line>11.4 The Comparison Tests</line>
+          <line>11.5 Alternating Series and Absolute Convergence</line>
+        </cell>
+      </row>
+      <row bottom="major">
+        <cell>Thu, Feb 11</cell>
+        <cell>
+          <line>11.6 The Ratio and Root Tests</line>
+          <line>11.8 Power Series</line>
+        </cell>
       </row>
       <row bottom="minor">
-        <cell>Mon, May 11</cell>
-        <cell><p>Material</p></cell>
-        <cell><p>Homework</p></cell>
+        <cell>Tue, Feb 16</cell>
+        <cell>
+          <line>11.9 Representations of Functions as Power Series</line>
+          <line>11.10 Taylor and Maclaurin Series</line>
+        </cell>
       </row>
       <row bottom="major">
-        <cell>Wed, May 13</cell>
-        <cell><p>Material</p></cell>
-        <cell><p>Homework</p></cell>
+        <cell>Thu, Feb 18</cell>
+        <cell><p><alert>Exam 3 (11.1<ndash/>11.2, 11.4<ndash/>11.6, 11.8<ndash/>11.10)</alert></p></cell>
       </row>
       <row bottom="minor">
-        <cell>Mon, May 18</cell>
-        <cell><p>Material</p></cell>
-        <cell><p>Homework</p></cell>
+        <cell>Tue, Feb 23</cell>
+        <cell><p>Review for the final exam</p></cell>
       </row>
       <row bottom="major">
-        <cell>Wed, May 20</cell>
-        <cell><p>Material</p></cell>
-        <cell><p>Homework</p></cell>
+        <cell>Thu, Feb 25</cell>
+        <cell><p><alert>Common Final Exam (tentative)</alert></p></cell>
       </row>
     </tabular>
   </table>

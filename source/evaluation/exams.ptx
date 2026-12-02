@@ -2,8 +2,9 @@
 <subsection xml:id="exams" label="exams" component="exams">
   <title>Exams</title>
   <p>
-    There will be two in-class exams and a cumulative final exam.
+    There will be three in-class exams and a cumulative final exam.
     The in-class exams will be given during the regular class meeting time in our usual classroom.
+    The final exam is a common exam shared by all sections of the course, and it is tentatively scheduled for the date below.
     The exams are scheduled as follows:
   </p>
 
@@ -15,15 +16,19 @@
       </row>
       <row>
 	<cell>Exam 1</cell>
-	<cell><custom ref="exam1"/>, <custom ref="year"/></cell>
+	<cell><custom ref="exam1"/></cell>
       </row>
       <row>
 	<cell>Exam 2</cell>
-	<cell><custom ref="exam2"/>, <custom ref="year"/></cell>
+	<cell><custom ref="exam2"/></cell>
+      </row>
+      <row>
+	<cell>Exam 3</cell>
+	<cell><custom ref="exam3"/></cell>
       </row>
       <row>
 	<cell>Final Exam</cell>
-	<cell><custom ref="finalexam"/>, <custom ref="year"/></cell>
+	<cell><custom ref="finalexam"/></cell>
       </row>
     </tabular>
   </assemblage>
@@ -41,7 +46,7 @@
 	</li>
 	<li>
 	  <p>
-	    The final exam date and time are scheduled in advance.
+	    The final exam is a common exam taken by every section of the course, so it cannot be rescheduled or made up.
 	    Failure to appear at the final exam will result in a grade of zero for the exam.
 	  </p>
 	</li>

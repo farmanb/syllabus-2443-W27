@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Per-course values. Each <custom ref="name"/> in the source is replaced by the matching <custom name="name"> below. -->
 <customizations>
-  <custom name="courseno">COURSE#</custom>
-  <custom name="sectionno">SECTION#</custom>
-  <custom name="term">TERM</custom>
-  <custom name="year">YEAR</custom>
-  <custom name="withdraw">Day of Week, Month, Day</custom>
+  <custom name="courseno">2443</custom>
+  <custom name="sectionno">005</custom>
+  <custom name="term">Winter</custom>
+  <custom name="year">2027</custom>
+  <custom name="withdraw">Friday, February 5</custom>
   <custom name="honorific"><abbr>Dr.</abbr></custom>
   <custom name="firstname">Blake</custom>
   <custom name="lastname">Farman</custom>
@@ -15,11 +15,12 @@
   <custom name="email">bfarman@latech.edu</custom>
   <custom name="website"><url href="https://blakefarman.phd"/></custom>
   <custom name="office">Nethken 235</custom>
-  <custom name="book">Book Title</custom>
-  <custom name="author">Authors</custom>
-  <custom name="edition">Nth</custom>
-  <custom name="ISBN">#############</custom>
-  <custom name="exam1">Day of Week, Month Day</custom>
-  <custom name="exam2">Day of Week, Month Day</custom>
-  <custom name="finalexam">Day of Week, Month Day</custom>
+  <custom name="book">Calculus: Early Transcendentals</custom>
+  <custom name="author">James Stewart, Daniel Clegg, and Saleem Watson</custom>
+  <custom name="edition">9th</custom>
+  <custom name="ISBN">978-1-337-61392-7</custom>
+  <custom name="exam1">Thursday, December 17, 2026</custom>
+  <custom name="exam2">Thursday, January 28, 2027</custom>
+  <custom name="exam3">Thursday, February 18, 2027</custom>
+  <custom name="finalexam">Thursday, February 25, 2027 (tentative)</custom>
 </customizations>
