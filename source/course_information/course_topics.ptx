@@ -2,6 +2,60 @@
 <subsection xml:id="course_topics" label="course_topics" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Course Topics</title>
   <p>
-    Course topics go here.
+    The course covers the following sections of the textbook (<xref ref="required_textbook" text="title"/>), in the order listed.
   </p>
+  <dl>
+    <li>
+      <title>Chapter 14: Partial Derivatives</title>
+      <p>
+        <ul>
+          <li><p>14.3 Partial Derivatives</p></li>
+          <li><p>14.4 Tangent Planes and Linear Approximations</p></li>
+          <li><p>14.5 The Chain Rule</p></li>
+          <li><p>14.6 Directional Derivatives and the Gradient Vector</p></li>
+          <li><p>14.7 Maximum and Minimum Values</p></li>
+          <li><p>14.8 Lagrange Multipliers</p></li>
+        </ul>
+      </p>
+    </li>
+    <li>
+      <title>Chapter 15: Multiple Integrals</title>
+      <p>
+        <ul>
+          <li><p>15.9 Change of Variables in Multiple Integrals</p></li>
+        </ul>
+      </p>
+    </li>
+    <li>
+      <title>Chapter 16: Vector Calculus</title>
+      <p>
+        <ul>
+          <li><p>16.1 Vector Fields</p></li>
+          <li><p>16.2 Line Integrals</p></li>
+          <li><p>16.3 The Fundamental Theorem for Line Integrals</p></li>
+          <li><p>16.4 Green<rsq/>s Theorem</p></li>
+          <li><p>16.5 Curl and Divergence</p></li>
+          <li><p>16.6 Parametric Surfaces and Their Areas</p></li>
+          <li><p>16.7 Surface Integrals</p></li>
+          <li><p>16.8 Stokes<rsq/> Theorem</p></li>
+          <li><p>16.9 The Divergence Theorem</p></li>
+        </ul>
+      </p>
+    </li>
+    <li>
+      <title>Chapter 11: Sequences, Series, and Power Series</title>
+      <p>
+        <ul>
+          <li><p>11.1 Sequences</p></li>
+          <li><p>11.2 Series</p></li>
+          <li><p>11.4 The Comparison Tests</p></li>
+          <li><p>11.5 Alternating Series and Absolute Convergence</p></li>
+          <li><p>11.6 The Ratio and Root Tests</p></li>
+          <li><p>11.8 Power Series</p></li>
+          <li><p>11.9 Representations of Functions as Power Series</p></li>
+          <li><p>11.10 Taylor and Maclaurin Series</p></li>
+        </ul>
+      </p>
+    </li>
+  </dl>
 </subsection>

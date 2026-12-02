@@ -2,7 +2,10 @@
 <subsection xml:id="exams" label="exams" component="exams">
   <title>Exams</title>
   <p>
-    There will be two in-class exams and a cumulative final exam.
+    There will be three in-class exams and a cumulative final exam.
+    The final exam is a common exam shared by all sections of the course; it is scheduled by the department and is given in the evening, outside of the regular class meeting time.
+    The date below is tentative.
+    The final date, time, and location will be announced during the quarter.
     The in-class exams will be given during the regular class meeting time in our usual classroom.
     The exams are scheduled as follows:
   </p>
@@ -15,15 +18,19 @@
       </row>
       <row>
 	<cell>Exam 1</cell>
-	<cell><custom ref="exam1"/>, <custom ref="year"/></cell>
+	<cell><custom ref="exam1"/></cell>
       </row>
       <row>
 	<cell>Exam 2</cell>
-	<cell><custom ref="exam2"/>, <custom ref="year"/></cell>
+	<cell><custom ref="exam2"/></cell>
+      </row>
+      <row>
+	<cell>Exam 3</cell>
+	<cell><custom ref="exam3"/></cell>
       </row>
       <row>
 	<cell>Final Exam</cell>
-	<cell><custom ref="finalexam"/>, <custom ref="year"/></cell>
+	<cell><custom ref="finalexam"/></cell>
       </row>
     </tabular>
   </assemblage>

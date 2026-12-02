@@ -2,6 +2,7 @@
 <subsection xml:id="course_description" label="course_description" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Course Description</title>
   <p>
-    Course description goes here
+    Differentiation of functions of several variables, vector calculus, Stokes<rsq/> theorem, Divergence theorem, multivariable optimization, Lagrange multipliers, infinite sequences, power series, Taylor series.
+    (3 semester credit hours.)
   </p>
 </subsection>
