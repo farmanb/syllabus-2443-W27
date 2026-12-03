@@ -3,6 +3,8 @@
   <title>Homework</title>
   <p>
     Homework is completed online using WeBWorK, and your homework grade is based on the work you submit there.
+    You access WeBWorK via the <q>WebWork</q> assignment in the <q>WebWork Launcher</q> module of our Canvas course, which automatically enrolls you in the WeBWorK course and logs you in, so there is no separate account to create.
+    Your WeBWorK score is passed back to Canvas, where it appears in the gradebook under the same assignment.
     Mathematics is learned by doing, so the homework is where most of your learning in this course will take place; working the problems yourself is the best preparation for the exams.
     Collaboration is encouraged, but each student must submit their own work.
   </p>
