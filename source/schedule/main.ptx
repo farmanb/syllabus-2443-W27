@@ -20,6 +20,7 @@
       <row bottom="minor">
         <cell>Tue, Dec 8</cell>
         <cell>
+          <line>14.4 Tangent Planes and Linear Approximations (continued)</line>
           <line>14.5 The Chain Rule</line>
           <line>14.6 Directional Derivatives and the Gradient Vector</line>
         </cell>
@@ -27,8 +28,8 @@
       <row bottom="major">
         <cell>Thu, Dec 10</cell>
         <cell>
+          <line>14.6 Directional Derivatives and the Gradient Vector (continued)</line>
           <line>14.7 Maximum and Minimum Values</line>
-          <line>14.8 Lagrange Multipliers</line>
         </cell>
       </row>
       <row bottom="minor">
@@ -37,90 +38,93 @@
       </row>
       <row bottom="major">
         <cell>Thu, Dec 17</cell>
-        <cell><p>TBA</p></cell>
+        <cell>
+          <line>14.8 Lagrange Multipliers</line>
+          <line>15.9 Change of Variables in Multiple Integrals</line>
+        </cell>
       </row>
       <row bottom="minor">
         <cell>Tue, Jan 5</cell>
+        <cell><p><alert>Exam 1 (14.3<ndash/>14.8, 15.9)</alert></p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Thu, Jan 7</cell>
         <cell>
           <line>16.1 Vector Fields</line>
           <line>16.2 Line Integrals</line>
         </cell>
       </row>
-      <row bottom="major">
-        <cell>Thu, Jan 7</cell>
+      <row bottom="minor">
+        <cell>Tue, Jan 12</cell>
         <cell>
           <line>16.2 Line Integrals (continued)</line>
           <line>16.3 The Fundamental Theorem for Line Integrals</line>
         </cell>
       </row>
-      <row bottom="minor">
-        <cell>Tue, Jan 12</cell>
+      <row bottom="major">
+        <cell>Thu, Jan 14</cell>
         <cell>
           <line>16.4 Green<rsq/>s Theorem</line>
           <line>16.5 Curl and Divergence</line>
         </cell>
       </row>
-      <row bottom="major">
-        <cell>Thu, Jan 14</cell>
-        <cell><p>16.6 Parametric Surfaces and Their Areas</p></cell>
-      </row>
       <row bottom="minor">
         <cell>Tue, Jan 19</cell>
+        <cell><p>16.6 Parametric Surfaces and Their Areas</p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Thu, Jan 21</cell>
         <cell>
           <line>16.6 Parametric Surfaces and Their Areas (continued)</line>
           <line>16.7 Surface Integrals</line>
         </cell>
       </row>
-      <row bottom="major">
-        <cell>Thu, Jan 21</cell>
+      <row bottom="minor">
+        <cell>Tue, Jan 26</cell>
         <cell>
           <line>16.7 Surface Integrals (continued)</line>
           <line>16.8 Stokes<rsq/> Theorem</line>
         </cell>
       </row>
-      <row bottom="minor">
-        <cell>Tue, Jan 26</cell>
-        <cell><p>16.9 The Divergence Theorem</p></cell>
-      </row>
       <row bottom="major">
         <cell>Thu, Jan 28</cell>
-        <cell><p><alert>Exam 2 (16.1<ndash/>16.9)</alert></p></cell>
+        <cell><p>16.9 The Divergence Theorem</p></cell>
       </row>
       <row bottom="minor">
         <cell>Tue, Feb 2</cell>
+        <cell><p><alert>Exam 2 (16.1<ndash/>16.9)</alert></p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Thu, Feb 4</cell>
         <cell>
           <line>11.1 Sequences</line>
           <line>11.2 Series</line>
         </cell>
       </row>
       <row bottom="major">
-        <cell>Thu, Feb 4</cell>
+        <cell>Thu, Feb 11</cell>
         <cell>
           <line>11.4 The Comparison Tests</line>
           <line>11.5 Alternating Series and Absolute Convergence</line>
         </cell>
       </row>
-      <row bottom="major">
-        <cell>Thu, Feb 11</cell>
+      <row bottom="minor">
+        <cell>Tue, Feb 16</cell>
         <cell>
           <line>11.6 The Ratio and Root Tests</line>
           <line>11.8 Power Series</line>
         </cell>
       </row>
+      <row bottom="major">
+        <cell>Thu, Feb 18</cell>
+        <cell><p><alert>Exam 3 (11.1<ndash/>11.2, 11.4<ndash/>11.6, 11.8)</alert></p></cell>
+      </row>
       <row bottom="minor">
-        <cell>Tue, Feb 16</cell>
+        <cell>Tue, Feb 23</cell>
         <cell>
           <line>11.9 Representations of Functions as Power Series</line>
           <line>11.10 Taylor and Maclaurin Series</line>
         </cell>
-      </row>
-      <row bottom="major">
-        <cell>Thu, Feb 18</cell>
-        <cell><p><alert>Exam 3 (11.1<ndash/>11.2, 11.4<ndash/>11.6, 11.8<ndash/>11.10)</alert></p></cell>
-      </row>
-      <row bottom="minor">
-        <cell>Tue, Feb 23</cell>
-        <cell><p>Review for the final exam</p></cell>
       </row>
       <row bottom="major">
         <cell>Thu, Feb 25</cell>
