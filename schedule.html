@@ -35,8 +35,8 @@ lang: "en-US",
 <meta name="twitter:description" content="Math 2443 – 005 – Winter 2027">
 <meta property="og:description" content="Math 2443 – 005 – Winter 2027">
 <meta name="twitter:card" content="summary">
-<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.59"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.59"></script><!--** eBookConfig configures Runestone components to run      **-->
-<!--** locally in the reader's browser                         **-->
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.57"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.57"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<!--** Runestone components to run locally in reader's browser **-->
 <!--** No external communication:                              **-->
 <!--**     log level is 0, Runestone Services are disabled     **-->
 <script type="text/javascript">
@@ -47,10 +47,21 @@ eBookConfig.course = 'PTX_Course_Title_Here';
 eBookConfig.basecourse = 'PTX_Base_Course';
 eBookConfig.isLoggedIn = false;
 eBookConfig.email = '';
+eBookConfig.isInstructor = false;
 eBookConfig.logLevel = 0;
 eBookConfig.username = '';
+eBookConfig.readings = null;
+eBookConfig.activities = null;
+eBookConfig.downloadsEnabled = false;
+eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
+eBookConfig.build_info = "";
+eBookConfig.python3 = null;
 eBookConfig.runestone_version = '8.4.6';
+eBookConfig.jobehost = '';
+eBookConfig.proxyuri_runs = '';
+eBookConfig.proxyuri_files = '';
+eBookConfig.enable_chatcodes =  false;
 </script>
 <!--*** Runestone Services ***-->
 <script src="_static/prefix-runtime.1efc9cb8a1f8a2d7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.aca9c30d77eb9bbd.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
@@ -191,11 +202,11 @@ eBookConfig.runestone_version = '8.4.6';
 </tr>
 <tr>
 <td class="l t b1 r0 l0 t0 lines">Tue, Dec 8</td>
-<td class="l t b1 r0 l0 t0 lines">14.5 The Chain Rule<br>14.6 Directional Derivatives and the Gradient Vector</td>
+<td class="l t b1 r0 l0 t0 lines">14.4 Tangent Planes and Linear Approximations (continued)<br>14.5 The Chain Rule<br>14.6 Directional Derivatives and the Gradient Vector</td>
 </tr>
 <tr>
 <td class="l t b3 r0 l0 t0 lines">Thu, Dec 10</td>
-<td class="l t b3 r0 l0 t0 lines">14.7 Maximum and Minimum Values<br>14.8 Lagrange Multipliers</td>
+<td class="l t b3 r0 l0 t0 lines">14.6 Directional Derivatives and the Gradient Vector (continued)<br>14.7 Maximum and Minimum Values</td>
 </tr>
 <tr>
 <td class="l t b1 r0 l0 t0 lines">Tue, Dec 15</td>
@@ -207,83 +218,81 @@ eBookConfig.runestone_version = '8.4.6';
 </tr>
 <tr>
 <td class="l t b3 r0 l0 t0 lines">Thu, Dec 17</td>
-<td class="l t b3 r0 l0 t0" style="max-width:480px;">
-<div class="para" id="schedule-table-2-8-2-1">TBA<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#schedule-table-2-8-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-</td>
+<td class="l t b3 r0 l0 t0 lines">14.8 Lagrange Multipliers<br>15.9 Change of Variables in Multiple Integrals</td>
 </tr>
 <tr>
 <td class="l t b1 r0 l0 t0 lines">Tue, Jan 5</td>
-<td class="l t b1 r0 l0 t0 lines">16.1 Vector Fields<br>16.2 Line Integrals</td>
+<td class="l t b1 r0 l0 t0" style="max-width:480px;">
+<div class="para" id="schedule-table-2-9-2-1">
+<em class="alert">Exam 1 (14.3–14.8, 15.9)</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#schedule-table-2-9-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</td>
 </tr>
 <tr>
 <td class="l t b3 r0 l0 t0 lines">Thu, Jan 7</td>
-<td class="l t b3 r0 l0 t0 lines">16.2 Line Integrals (continued)<br>16.3 The Fundamental Theorem for Line Integrals</td>
+<td class="l t b3 r0 l0 t0 lines">16.1 Vector Fields<br>16.2 Line Integrals</td>
 </tr>
 <tr>
 <td class="l t b1 r0 l0 t0 lines">Tue, Jan 12</td>
-<td class="l t b1 r0 l0 t0 lines">16.4 Green’s Theorem<br>16.5 Curl and Divergence</td>
+<td class="l t b1 r0 l0 t0 lines">16.2 Line Integrals (continued)<br>16.3 The Fundamental Theorem for Line Integrals</td>
 </tr>
 <tr>
 <td class="l t b3 r0 l0 t0 lines">Thu, Jan 14</td>
-<td class="l t b3 r0 l0 t0" style="max-width:480px;">
-<div class="para" id="schedule-table-2-12-2-1">16.6 Parametric Surfaces and Their Areas<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#schedule-table-2-12-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-</td>
+<td class="l t b3 r0 l0 t0 lines">16.4 Green’s Theorem<br>16.5 Curl and Divergence</td>
 </tr>
 <tr>
 <td class="l t b1 r0 l0 t0 lines">Tue, Jan 19</td>
-<td class="l t b1 r0 l0 t0 lines">16.6 Parametric Surfaces and Their Areas (continued)<br>16.7 Surface Integrals</td>
+<td class="l t b1 r0 l0 t0" style="max-width:480px;">
+<div class="para" id="schedule-table-2-13-2-1">16.6 Parametric Surfaces and Their Areas<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#schedule-table-2-13-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</td>
 </tr>
 <tr>
 <td class="l t b3 r0 l0 t0 lines">Thu, Jan 21</td>
-<td class="l t b3 r0 l0 t0 lines">16.7 Surface Integrals (continued)<br>16.8 Stokes’ Theorem</td>
+<td class="l t b3 r0 l0 t0 lines">16.6 Parametric Surfaces and Their Areas (continued)<br>16.7 Surface Integrals</td>
 </tr>
 <tr>
 <td class="l t b1 r0 l0 t0 lines">Tue, Jan 26</td>
-<td class="l t b1 r0 l0 t0" style="max-width:480px;">
-<div class="para" id="schedule-table-2-15-2-1">16.9 The Divergence Theorem<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#schedule-table-2-15-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-</td>
+<td class="l t b1 r0 l0 t0 lines">16.7 Surface Integrals (continued)<br>16.8 Stokes’ Theorem</td>
 </tr>
 <tr>
 <td class="l t b3 r0 l0 t0 lines">Thu, Jan 28</td>
 <td class="l t b3 r0 l0 t0" style="max-width:480px;">
-<div class="para" id="schedule-table-2-16-2-1">
-<em class="alert">Exam 2 (16.1–16.9)</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#schedule-table-2-16-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="schedule-table-2-16-2-1">16.9 The Divergence Theorem<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#schedule-table-2-16-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </td>
 </tr>
 <tr>
 <td class="l t b1 r0 l0 t0 lines">Tue, Feb 2</td>
-<td class="l t b1 r0 l0 t0 lines">11.1 Sequences<br>11.2 Series</td>
+<td class="l t b1 r0 l0 t0" style="max-width:480px;">
+<div class="para" id="schedule-table-2-17-2-1">
+<em class="alert">Exam 2 (16.1–16.9)</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#schedule-table-2-17-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</td>
 </tr>
 <tr>
 <td class="l t b3 r0 l0 t0 lines">Thu, Feb 4</td>
-<td class="l t b3 r0 l0 t0 lines">11.4 The Comparison Tests<br>11.5 Alternating Series and Absolute Convergence</td>
+<td class="l t b3 r0 l0 t0 lines">11.1 Sequences<br>11.2 Series</td>
 </tr>
 <tr>
 <td class="l t b3 r0 l0 t0 lines">Thu, Feb 11</td>
-<td class="l t b3 r0 l0 t0 lines">11.6 The Ratio and Root Tests<br>11.8 Power Series</td>
+<td class="l t b3 r0 l0 t0 lines">11.4 The Comparison Tests<br>11.5 Alternating Series and Absolute Convergence</td>
 </tr>
 <tr>
 <td class="l t b1 r0 l0 t0 lines">Tue, Feb 16</td>
-<td class="l t b1 r0 l0 t0 lines">11.9 Representations of Functions as Power Series<br>11.10 Taylor and Maclaurin Series</td>
+<td class="l t b1 r0 l0 t0 lines">11.6 The Ratio and Root Tests<br>11.8 Power Series</td>
 </tr>
 <tr>
 <td class="l t b3 r0 l0 t0 lines">Thu, Feb 18</td>
 <td class="l t b3 r0 l0 t0" style="max-width:480px;">
 <div class="para" id="schedule-table-2-21-2-1">
-<em class="alert">Exam 3 (11.1–11.2, 11.4–11.6, 11.8–11.10)</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#schedule-table-2-21-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<em class="alert">Exam 3 (11.1–11.2, 11.4–11.6, 11.8)</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#schedule-table-2-21-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </td>
 </tr>
 <tr>
 <td class="l t b1 r0 l0 t0 lines">Tue, Feb 23</td>
-<td class="l t b1 r0 l0 t0" style="max-width:480px;">
-<div class="para" id="schedule-table-2-22-2-1">Review for the final exam<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#schedule-table-2-22-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-</td>
+<td class="l t b1 r0 l0 t0 lines">11.9 Representations of Functions as Power Series<br>11.10 Taylor and Maclaurin Series</td>
 </tr>
 <tr>
 <td class="l t b3 r0 l0 t0 lines">Thu, Feb 25</td>
