@@ -4,6 +4,7 @@
   <p>
     The course covers the following sections of the <xref ref="required_textbook" text="custom">textbook</xref>, in the order listed.
   </p>
+  <p>
   <dl>
     <li>
       <title>Chapter 14: Partial Derivatives</title>
@@ -58,4 +59,5 @@
       </p>
     </li>
   </dl>
+  </p>
 </subsection>
