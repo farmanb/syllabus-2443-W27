@@ -45,7 +45,7 @@
       </row>
       <row bottom="minor">
         <cell>Tue, Jan 5</cell>
-        <cell><p><alert>Exam 1 (14.3<ndash/>14.8, 15.9)</alert></p></cell>
+        <cell><p><alert>Exam 1 (14.3<ndash/>14.8)</alert></p></cell>
       </row>
       <row bottom="major">
         <cell>Thu, Jan 7</cell>
@@ -92,7 +92,7 @@
       </row>
       <row bottom="minor">
         <cell>Tue, Feb 2</cell>
-        <cell><p><alert>Exam 2 (16.1<ndash/>16.9)</alert></p></cell>
+        <cell><p><alert>Exam 2 (15.9, 16.1<ndash/>16.9)</alert></p></cell>
       </row>
       <row bottom="major">
         <cell>Thu, Feb 4</cell>
